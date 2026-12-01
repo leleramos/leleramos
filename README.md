@@ -10,7 +10,7 @@ Me chamo Letícia Ramos Batista e moro em Brasília. Sou estudante de Análise e
  
 #
 
-<img align="right" alt="" height="190px" src="./src/edgerunners.gif">
+<img align="right" alt="" height="190px" src="./src/download (3).gif">
 
 <h3 align="left">Connect with me!</h3>
 
