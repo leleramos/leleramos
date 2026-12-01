@@ -16,6 +16,9 @@ Me chamo Letícia Ramos Batista e moro em Brasília. Sou estudante de Análise e
 
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/leticiaramos31/)
+[![Instagram](https://img.shields.io/badge/-Instagram-000?style=for-the-badge&logo=instagram&logoColor=FF00F6&color:FFF)](https://www.instagram.com/leticiayramos)
+[![Email](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=gmail&logoColor=FF00F6&color=FFF)](mailto:tici.raamos@gmail.com)
+
 
 
 <h3 align="left">My Stack ~</h3>
