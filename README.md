@@ -6,7 +6,7 @@
 
 #
 
-Me chamo Letícia Ramos Batista, tenho 20 anos e moro em Brasília. Sou estudante de Análise e Desenvolvimento de Sistemas na faculdade Uniprojeção. Gosto muito de FrontEnd e área de dados. 
+Me chamo Letícia Ramos Batista, tenho 20 anos e moro em Brasília. Sou estudante de Análise e Desenvolvimento de Sistemas na faculdade Uniprojeção. Sou estagiária na Biblioteca Nacional vinculada com a Secretaria de Estado e Economia do Distrito Federal.  
  
 #
 
